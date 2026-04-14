@@ -1,0 +1,17 @@
+.box3 {
+  width: 100px;
+  height: 100px;
+  background-color: brown;
+  animation: mover 3s infinite;
+}
+@keyframes mover {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(200px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
